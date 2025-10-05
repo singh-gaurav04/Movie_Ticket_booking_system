@@ -9,7 +9,7 @@ A comprehensive Django REST API for managing movie ticket bookings with JWT auth
 - **Show Scheduling**: Create and manage movie shows with different screens
 - **Seat Booking**: Real-time seat availability and booking system
 - **Booking Management**: View and cancel bookings
-- **API Documentation**: Interactive Swagger UI and ReDoc documentation
+- **API Documentation**: Interactive Swagger UI
 - **Data Validation**: Comprehensive input validation and error handling
 
 ## 🏗️ System Architecture
