@@ -143,12 +143,11 @@ movie-ticket-booking-system/
 ```
 
 ### 📸 Screenshots
-
-| ![Signup ](media/signup.png) |
-| ![Login](media/login.png) |
-| ![moviesList](media/movies.png) |
-| ![shows](media/shows.png) |
-| ![swagger](media/swagger.png) |
+ ![Signup ](media/signup.png) 
+![Login](media/login.png)
+![moviesList](media/movies.png) 
+ ![shows](media/shows.png) 
+![swagger](media/swagger.png) 
 
 ```
 
