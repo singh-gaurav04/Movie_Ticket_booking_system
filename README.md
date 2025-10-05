@@ -151,33 +151,4 @@ movie-ticket-booking-system/
 
 ```
 
-#### Database Schema Visualization
-```
-┌─────────────┐    ┌─────────────┐    ┌─────────────┐
-│    User     │    │    Movie    │    │    Show     │
-├─────────────┤    ├─────────────┤    ├─────────────┤
-│ id (PK)     │    │ id (PK)     │    │ id (PK)     │
-│ username    │    │ title       │    │ movie_id(FK)│
-│ email       │    │ duration    │    │ screen_name │
-│ password    │    │ created_at  │    │ date_time   │
-│ created_at  │    │ updated_at  │    │ total_seats │
-└─────────────┘    └─────────────┘    └─────────────┘
-       │                   │                   │
-       │                   │                   │
-       │                   │                   │
-       └───────────────────┼───────────────────┘
-                           │
-                    ┌─────────────┐
-                    │   Booking   │
-                    ├─────────────┤
-                    │ id (PK)     │
-                    │ user_id(FK) │
-                    │ show_id(FK) │
-                    │ seat_number │
-                    │ status      │
-                    │ created_at  │
-                    └─────────────┘
-```
-
-
-**Happy Booking! 🎭🍿**
+**Gaurav Singh! 🎭🍿**
